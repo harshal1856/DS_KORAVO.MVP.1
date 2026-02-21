@@ -1,0 +1,30 @@
+# SAGE Engine - Requirements for Python 3.13
+
+# Core Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.4.0
+
+# Graph Processing
+networkx>=3.2
+python-louvain>=0.16
+
+# LangGraph (stateful agents)
+langgraph>=0.2.0
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+
+# Data processing (no version pin - let pip find compatible)
+pandas
+numpy
+python-multipart>=0.0.6
+
+# HTTP client
+httpx>=0.25.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Qdrant (optional - for persistent vector memory)
+qdrant-client>=1.7.0

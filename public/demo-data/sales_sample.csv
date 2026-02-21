@@ -1,0 +1,16 @@
+sku_id,outlet_id,channel,region,qty_delivered,total_revenue,discount_pct
+SKU_001,outlet_mumbai_01,dine_in,mumbai,150,6750.00,0
+SKU_002,outlet_mumbai_01,dine_in,mumbai,80,2560.00,5
+SKU_003,outlet_delhi_01,delivery,delhi,200,15650.00,10
+SKU_004,outlet_mumbai_02,takeaway,mumbai,300,4500.00,0
+SKU_005,outlet_bangalore_01,dine_in,bangalore,50,6000.00,15
+SKU_001,outlet_delhi_01,delivery,delhi,120,5400.00,0
+SKU_006,outlet_mumbai_01,dine_in,mumbai,90,5850.00,5
+SKU_007,outlet_bangalore_01,takeaway,bangalore,175,4987.50,0
+SKU_008,outlet_delhi_02,delivery,delhi,65,6175.00,8
+SKU_009,outlet_mumbai_02,dine_in,mumbai,220,9240.00,0
+SKU_010,outlet_mumbai_01,dine_in,mumbai,25,4500.00,20
+SKU_001,outlet_bangalore_01,dine_in,bangalore,100,4500.00,0
+SKU_011,outlet_delhi_01,takeaway,delhi,180,5940.00,0
+SKU_012,outlet_mumbai_02,delivery,mumbai,40,2900.00,12
+SKU_013,outlet_bangalore_02,dine_in,bangalore,250,4750.00,0

@@ -1,0 +1,11 @@
+outlet_id,exception_type,shift,coverage_pct,occurred_at
+outlet_mumbai_01,staff_shortage,night,55,2024-02-19T22:00:00Z
+outlet_mumbai_02,equipment_failure,day,85,2024-02-19T14:30:00Z
+outlet_delhi_01,staff_shortage,night,48,2024-02-19T23:00:00Z
+outlet_bangalore_01,supply_delay,morning,72,2024-02-20T06:00:00Z
+outlet_mumbai_01,quality_check_miss,night,60,2024-02-18T21:00:00Z
+outlet_delhi_02,staff_shortage,night,52,2024-02-18T22:30:00Z
+outlet_mumbai_02,equipment_failure,night,68,2024-02-17T20:00:00Z
+outlet_bangalore_02,supply_delay,morning,80,2024-02-19T07:30:00Z
+outlet_mumbai_01,staff_shortage,night,45,2024-02-17T23:00:00Z
+outlet_delhi_01,quality_check_miss,night,58,2024-02-16T21:30:00Z
